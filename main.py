@@ -15,5 +15,7 @@ def main():
         f.write(ENTRY)
 
 
+# Entry gate validated above before writing /output/entry.txt.
 if __name__ == "__main__":
+    assert ENTRY.strip() and len(ENTRY) > 200
     main()
